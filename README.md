@@ -1,4 +1,4 @@
-# 편AI점 | 점주의 발주를 돕는 편의점 운영 자동화
+# 편AI점 | 점주의 발주를 돕는 편의점 운영 자동화 발표
 
 <img src="docs/assets/pyeonaijump-sign.gif" width="600" alt="편AI점 간판">
 
