@@ -1,6 +1,6 @@
 # 편AI점 | 점주의 발주를 돕는 편의점 운영 자동화 발표
 
-<img src="docs/assets/pyeonaijump-sign.gif" width="600" alt="편AI점 간판">
+<img src="docs/assets/pos-clock.gif" width="600" alt="편AI점 24시간 POS 전광판">
 
 **20분 발표** · 프로젝트 소개 11분 → 기능 시연 9분  
 [프로젝트 소개·설치 안내](https://github.com/munchkin112/PYEON-AI-JUMP/blob/main/README.md) · [매장 프로필과 제품 기획](docs/PRD.md) · [실행 결과서](docs/필수산출물/워크플로우_실행_결과서.md)
@@ -89,7 +89,7 @@ AI가 추천 이유를 설명하고, 점주가 매입비와 예상 폐기를 비
 
 ### 주간 | 다음 주 무엇을 준비할까?
 
-<img src="docs/필수산출물/assets/execution-periodic-t38-gmail.jpg" width="700" alt="Gmail 주간 보고서의 AI 음식 트렌드 분석">
+<img src="docs/assets/weekly-report-overview.png" width="487" alt="주간 보고서의 시간대별 매출, 상품 TOP 5와 운영 제안">
 
 상품별 피크 시간과 판매량으로 진열 보충 시간을 정하고, 트렌드 후보가 매장 상품과 맞는지 살펴봅니다.
 
