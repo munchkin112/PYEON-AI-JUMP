@@ -5,9 +5,17 @@
 **20분 발표** · 프로젝트 소개 11분 → 기능 시연 9분  
 [프로젝트 소개·설치 안내](https://github.com/munchkin112/PYEON-AI-JUMP/blob/main/README.md) · [매장 프로필과 제품 기획](docs/PRD.md) · [실행 결과서](docs/필수산출물/워크플로우_실행_결과서.md)
 
-## 01. 팀과 프로젝트
+## 01. 프로젝트 소개
 
-점주가 Discord에서 발주 계획을 검토하고 승인하면, ERP에 공급업체별 견적 요청 초안이 남습니다.
+> **어제 점심에 참치마요 삼각김밥이 일찍 다 팔렸습니다. 점주라면 오늘 몇 개를 발주하시겠습니까?**
+
+어제보다 더 주문하려는 순간, 두 가지가 걸립니다. 지금 냉장고에 몇 개가 남았을까요? 오늘 오후에 이미 몇 개가 들어오기로 했을까요?
+
+**편AI점**은 점주가 매일 내리는 이 결정에서 출발했습니다. 판매 이력과 현재 재고, 입고 예정량을 모아 발주안을 추천하고, 점주가 Discord에서 검토·승인하면 ERP에 발주 초안을 남깁니다.
+
+## 팀 소개 | Shelfie
+
+**Shelfie**는 진열대를 뜻하는 *Shelf*와 자신의 모습을 담는 *Selfie*를 합친 이름입니다. 점주가 자기 매장을 스스로 들여다보고, 진열대에 무엇을 얼마나 채울지 결정하도록 돕겠다는 뜻을 담았습니다.
 
 | 팀원 | 역할 | 담당 영역 |
 | :---: | --- | --- |
@@ -15,6 +23,8 @@
 | <a href="https://github.com/swoo4446?tab=repositories"><strong>이성우</strong><br><img src="https://github.com/swoo4446.png?size=160" width="80" height="80" alt="이성우 GitHub 프로필 사진"></a> | **발주&nbsp;자동화**<br>**운영&nbsp;문의** | n8n 발주·문의 에이전트 개발<br>발주 의사결정 엔진과 승인 흐름 구현, Odoo 연동 |
 | <a href="https://github.com/thwjd9393?tab=repositories"><strong>배소정</strong><br><img src="https://github.com/thwjd9393.png?size=160" width="80" height="80" alt="배소정 GitHub 프로필 사진"></a> | **운영&nbsp;보고서**<br>**AI&nbsp;트렌드&nbsp;분석** | n8n 주·월간 보고서와 매출·상품 순위·저판매 상품 시각화, Gmail 발송·Discord 알림 연동<br>블로그·뉴스·네이버 데이터랩 기반 음식 트렌드 분석 및 Odoo 유사 상품 매칭·추천 근거 제공<br>RAG 챗봇·가드레일 구축 |
 | <a href="https://github.com/seoyun-park?tab=repositories"><strong>박서윤</strong><br><img src="https://github.com/seoyun-park.png?size=160" width="80" height="80" alt="박서윤 GitHub 프로필 사진"></a> | **운영&nbsp;안정화**<br>**서비스&nbsp;검증** | Discord·n8n·Odoo 연동 검수<br>발주 승인·거절·재승인 시나리오 테스트<br>검수표와 실행 증빙 정리 |
+
+임익현이 설계 배경과 점주의 이용 흐름을 소개한 뒤, 팀원이 실제 화면에서 발주 과정을 시연합니다.
 
 ## 02. 왜 오픈소스 ERP와 Discord인가
 
