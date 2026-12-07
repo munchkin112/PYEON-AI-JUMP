@@ -44,10 +44,22 @@
 
 점주는 교대 직원과 매장을 운영하며 발주를 직접 승인합니다. 모의 POS의 11월 3~30일 집계에서는 **12~14시** 매출이 가장 높고 **18~20시**가 뒤를 이었습니다. 점주의 고민은 점심 품절과 영업 후 남는 신선식품을 함께 줄이는 것입니다.
 
+### 언제 더 채워야 할까?
+
+![2시간 구간별 세전 매출 예시](docs/assets/presentation/sales-hours.png)
+
+첨부 그래프는 시간대 비교 예시입니다. 11월 3~30일 모의 POS 집계에서도 점심(12~14시), 저녁(18~20시) 순으로 매출이 높았습니다.
+
+### 얼마나 발주할까?
+
+<img src="docs/assets/presentation/order-pending.png" width="610" alt="12월 7일 균형형 발주 계획">
+
+12월 7일 점검의 균형형 계획입니다. 점주는 발주 금액 **1,534,130원**과 기대이익 **463,215원**, 예상 폐기 **31개**, 미충족 수요 **107.1개**를 한 카드에서 비교합니다.
+
 ## 04. 발주 흐름
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["정기 점검 또는 Discord 발주점검"] --> B["판매 이력 · 현재 재고 · 확정 입고 조회"]
     B --> C["전략별 수량과 금액 계산"]
     C --> D{"점주의 Discord 검토"}
@@ -69,4 +81,40 @@ AI가 추천 이유를 설명하고, 점주가 매입비와 예상 폐기를 비
 | 주간 | Gmail에서 일별 매출·상품별 피크 시간·소셜 음식 트렌드 확인 |
 | 월간 | Gmail에서 주차별 매출·카테고리 비중·저판매 상품 확인. 보고서 발행 알림은 Discord로 수신 |
 
-<img src="docs/필수산출물/assets/execution-periodic-t38-sales-hours.png" width="560" alt="모의 POS 판매 시각을 반영한 2시간 단위 매출 그래프">
+### 근무 중 · 규정 문의
+
+환불처럼 질문의 뜻이 모호하면 먼저 상황을 확인합니다. 규정을 찾으면 답변에 조항을 붙여 직원이 원문을 확인할 수 있습니다.
+
+<img src="docs/assets/chatbot/clarify.png" width="410" alt="환불 문의의 뜻을 다시 확인하는 Discord 챗봇"> <img src="docs/assets/chatbot/ground.png" width="410" alt="입고 차이 문의에 입고검수 조항을 인용한 답변">
+
+### 주간 · 다음 주 무엇을 준비할까?
+
+<img src="docs/필수산출물/assets/execution-periodic-t38-gmail.jpg" width="700" alt="Gmail 주간 보고서의 AI 음식 트렌드 분석">
+
+상품별 피크 시간과 판매량으로 진열 보충 시간을 정하고, 트렌드 후보가 매장 상품과 맞는지 살펴봅니다.
+
+### 월간 · 다음 달에도 이만큼 들여놓을까?
+
+<img src="docs/필수산출물/assets/execution-periodic-time-qa-monthly.jpg" width="760" alt="모의 POS로 재실행한 월간 판매 보고서">
+
+주차별 매출, 카테고리 비중, 저판매 상품을 함께 봅니다. 판매량이 적은 상품은 재고와 품절 여부까지 확인한 뒤 다음 발주량을 결정합니다.
+
+## 06. 검증 결과와 시연 관전 포인트
+
+### Discord에서 승인한 계획이 ERP에 남았나?
+
+<img src="docs/assets/presentation/approved.png" width="560" alt="12월 4일 Discord 승인 완료 카드와 초안 번호 P00024">
+
+<img src="docs/assets/presentation/erp-rfq.png" width="800" alt="Odoo 구매 화면에서 같은 번호 P00024의 견적 요청과 품목 확인">
+
+12월 4일 재제안 건입니다. Discord 승인 카드와 Odoo 견적 요청의 번호는 모두 **P00024**입니다. Discord 발주 금액 2,660,125원은 [ERP 상세 화면의 공급가액](docs/필수산출물/assets/execution-approval-erp-detail.png)과 일치합니다.
+
+### 같은 승인 요청을 두 번 보내면?
+
+<img src="docs/assets/presentation/disabled.png" width="510" alt="처리된 계획에서 승인과 수량 수정 버튼이 비활성화된 화면">
+
+처리된 카드에서는 승인 버튼이 비활성화됩니다. 별도 로컬 테스트에서는 같은 승인 요청을 두 번 보내 ERP 초안 건수 **0 → 1 → 1**을 확인했습니다.
+
+[첫 승인 실행](docs/필수산출물/assets/execution-approval-local-first.jpg) · [같은 요청 재실행](docs/필수산출물/assets/execution-approval-local-replay.jpg)
+
+**이어서 박서윤 님이 점주 화면에서 조건 재제안 → 승인 → ERP 초안 확인 과정을 시연합니다.**
