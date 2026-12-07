@@ -1,6 +1,6 @@
 # 편AI점 | 점주의 발주를 돕는 편의점 운영 자동화 발표
 
-<img src="docs/assets/pos-clock.gif" width="600" alt="편AI점 24시간 POS 전광판">
+<img src="docs/assets/order-line-blue-recommend.gif" width="600" alt="오늘의 발주 — POS 판매부터 수량 추천, 점주 승인, ERP 초안까지">
 
 **20분 발표** · 프로젝트 소개 11분 → 기능 시연 9분  
 [프로젝트 소개·설치 안내](https://github.com/munchkin112/PYEON-AI-JUMP/blob/main/README.md) · [매장 프로필과 제품 기획](docs/PRD.md) · [실행 결과서](docs/필수산출물/워크플로우_실행_결과서.md)
